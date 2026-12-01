@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Web | Israel Lozano</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.1/css/all.css" crossorigin="anonymous">
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">&lt; Israel /&gt;</a>
+        <a href="#" class="home"><i class="fa fa-home"></i></a>
+        <button class="menu-toggle" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+    <main>
+        <!-- HERO CONTENT -->
+        <section id="hero">
+            <div class="hero-content">
+                <div class="hero-tabs">
+                    <a href="#proyectos" class="hero-tab">
+                        <span class="tab-icon">🚀</span>
+                        <span class="tab-text">Ver proyectos</span>
+                    </a>
+                    <a href="#contacto" class="hero-tab">
+                        <span class="tab-icon">✉️</span>
+                        <span class="tab-text">Contacto</span>
+                    </a>
+                </div>
+                <img src="img/hero/img/my_name_is.png" alt="'My Name Is' Card" class="hero-sticker">
+                <div class="hero-img">
+                    <img src="img/hero/img/IMG-20231015-WA0474.jpg" alt="imagen Israel">
+                </div>
+                <div class="hero-text">
+                    <span class="badge-role">Full-Stack / Web Developer</span>
+                    <h1>¿Quién soy?</h1>
+                    <p>Me llamo Israel, tengo 26 años y soy desarrollador de software. Soy una persona a la que le
+                        encanta
+                        crear y diseñar además de tener una gran curiosidad y ganas de aprender, ya no solo en el ámbito
+                        profesional del software, sino también en todo aspecto que me genera interés. </p>
+                </div>
+            </div>
+            <div class="hero-widgets">
+                <div class="widget-card widget-languages">
+                    <img src="img/hero/icons/language_ico.png" alt="Icono Idiomas" class="widget-sticker sticker-left">
+                    <span class="widget-tag">Idiomas</span>
+                    <h3>ES / EN</h3>
+                    <p>Español &middot; Inglés</p>
+                </div>
+                <div class="widget-card widget-location">
+                    <img src="img/hero/icons/location_ico.png" alt="Icono Ubicación"
+                        class="widget-sticker sticker-right">
+                    <span class="widget-tag">Ubicación</span>
+                    <h3>Málaga, España</h3>
+                    <p>Presencial &middot; Híbrido &middot; Remoto</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi">
+            <div class="section-header">
+                <span class="badge-role">Trayectoria & Perfil</span>
+                <h2>Sobre Mí</h2>
+                <p class="section-desc">Desarrollador Web Junior Full-Stack con tendencia hacia el frontend y con sólida
+                    formación y experiencia utilizando HTML, CSS y JavaScript además de nociones en bases de datos
+                    relacionales
+                    (SQL) y backend con PHP, Java y Spring Boot. Proactivo, adaptable y
+                    enfocado en la resolución de problemas de una manera eficiente y lógica.</p>
+            </div>
+
+            <!-- Columna: TIMELINE -->
+            <div class="about-grid">
+                <div class="timeline-container">
+                    <h3 class="subsection-title">Experiencia y formación</h3>
+                    <!-- Item 1: Davante -->
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <span class="timeline-date">MAR 2026 - JUN 2026</span>
+                            <div class="timeline-content">
+                                <span class="timeline-badge">💼</span>
+                                <h4>Desarrollador Web &middot; <span>Davante</span></h4>
+                                <div class="timeline-tags">
+                                    <span>Java</span>
+                                    <span>Spring Boot</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2: Grado superior DAW -->
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <span class="timeline-date">SEP 2024 - JUN 2026</span>
+                            <div class="timeline-content">
+                                <span class="timeline-badge">📚</span>
+                                <h4>Técnico Superior en Desarrollo de Aplicaciones Web (DAW) &middot; <span>Davante
+                                        MEDAC
+                                        Nova</span></h4>
+                                <div class="timeline-tags">
+                                    <span>PHP</span>
+                                    <span>Frontend</span>
+                                    <span>Backend</span>
+                                    <span>Java</span>
+                                    <span>SQL</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 3: IMFE PTA Málaga -->
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <span class="timeline-date">JUN 2023 - JUN 2024</span>
+                            <div class="timeline-content">
+                                <span class="timeline-badge">💼</span>
+                                <h4> Diseño & Confección de Páginas Web &middot; <span>IMFE Parque
+                                        Tecnológico</span></h4>
+                                <div class="timeline-tags">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 4: Teleco -->
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+
+                            <span class="timeline-date">SEP 2016 - DIC 2018</span>
+                            <div class="timeline-content">
+                                <span class="timeline-badge">📚</span>
+                                <h4>Técnico en Telecomunicaciones (FP Grado Medio) &middot; <span>IES Mare
+                                        Nostrum</span></h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Columna: Destacados (Idiomas y hobbies) -->
+                <div class="about-sidebar">
+                    <h3 class="subsection-title" style="text-align: center;">Otras certificaciones</h3>
+                    <!-- Inglés C1 -->
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🇬🇧</div>
+                        <div>
+                            <h4>Inglés - C1</h4>
+                            <p>Certificación Oficial Trinity College London</p>
+                        </div>
+                    </div>
+                    <!-- Certificacion FCC -->
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><img src="img/about-me/img/fcc_logo.jpg" alt="freeCodeCamp"
+                                title="freeCodeCamp"></div>
+                        <div>
+                            <h4>Responsive Web Design</h4>
+                            <p>freeCodeCamp Certified</p>
+                        </div>
+                    </div>
+                    <!-- Hobbies -->
+                    <div class="hobbies-card">
+                        <h3 class="subsection-title">Hobbies & Intereses</h3>
+                        <div class="hobbies-container">
+                            <div class="widget-hobby widget-hobby-games">
+                                <img src="img/about-me/icons/controller_ico.png" alt="Silbato"
+                                    class="hobby-side-icon icon-left">
+                                <img src="img/about-me/icons/space_invaders.png" alt="Málaga CF"
+                                    class="hobby-side-icon icon-right">
+                                <h3>Videojuegos</h3>
+                            </div>
+                            <div class="widget-hobby widget-hobby-football">
+                                <img src="img/about-me/icons/balon.png" alt="Silbato" class="hobby-side-icon icon-left">
+                                <img src="img/about-me/icons/malaga.png" alt="Málaga CF"
+                                    class="hobby-side-icon icon-right">
+                                <h3>Fútbol</h3>
+                            </div>
+                            <div class="widget-hobby widget-hobby-film">
+                                <img src="img/about-me/icons/claqueta_ico.png" alt="Silbato"
+                                    class="hobby-side-icon icon-left">
+                                <img src="img/about-me/icons/popcorn_ico.png" alt="Málaga CF"
+                                    class="hobby-side-icon icon-right">
+                                <h3>Cine & Series</h3>
+                            </div>
+                            <div class="widget-hobby widget-hobby-music">
+                                <img src="img/about-me/icons/headphones.webp" alt="Silbato"
+                                    class="hobby-side-icon icon-left">
+                                <img src="img/about-me/icons/guitarra_electrica.png" alt="Málaga CF"
+                                    class="hobby-side-icon icon-right">
+                                <h3>Música & Podcasts</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+            <div class="section-header">
+                <span class="badge-role">Conocimientos & Herramientas</span>
+                <h2>Habilidades & Stack Tecnológico</h2>
+                <p class="section-desc">
+                    Tecnologías y herramientas con las que construyo soluciones, las que estoy explorando actualmente y
+                    mi hoja de ruta de aprendizaje.
+                </p>
+            </div>
+
+            <div class="stack-container">
+                <!-- Logos de IDEs -->
+                <div class="ide-container">
+                    <h3>IDEs</h3>
+                    <div class="ide-img">
+                        <img src="img/stack/lang-logos/Visual_Studio_Code.png" alt="Visual Studio Code"
+                            title="Visual Studio Code">
+                        <img src="img/stack/lang-logos/AntigravityIDE_logo.png" alt="Antigravity" title="Antigravity">
+                    </div>
+                </div>
+                <!-- Logos de lenguajes -->
+                <div class="tech-wrapper">
+                    <div class="tech-container">
+                        <h3>Lenguajes y frameworks</h3>
+                        <!-- Mi stack -->
+                        <div class="tech-card is-active" data-category="stack" title="HTML5">
+                            <img src="img/stack/lang-logos/HTML5_logo.webp" alt="HTML5">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="CSS3">
+                            <img src="img/stack/lang-logos/CSS3_logo.webp" alt="CSS3">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="JavaScript">
+                            <img src="img/stack/lang-logos/javascript_logo.webp" alt="JavaScript">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="Java">
+                            <img src="img/stack/lang-logos/java_logo.png" alt="Java">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="Spring Boot">
+                            <img src="img/stack/lang-logos/spring_boot_logo.webp" alt="Spring Boot">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="PHP">
+                            <img src="img/stack/lang-logos/php_logo.webp" alt="PHP">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="SQL">
+                            <img src="img/stack/lang-logos/MySQL-Logo.png" alt="SQL">
+                        </div>
+                        <div class="tech-card is-active" data-category="stack" title="Git">
+                            <img src="img/stack/lang-logos/Git_Icon.svg.webp" alt="Git">
+                        </div>
+                        <!-- Aprendiendo -->
+                        <div class="tech-card" data-category="learning" title="Python">
+                            <img src="img/stack/lang-logos/python_logo.webp" alt="Python">
+                        </div>
+                        <div class="tech-card" data-category="learning" title="TailwindCSS">
+                            <img src="img/stack/lang-logos/tailwind_logo.webp" alt="TailwindCSS">
+                        </div>
+                        <!-- Me interesan -->
+                        <div class="tech-card" data-category="pending" title="React">
+                            <img src="img/stack/lang-logos/react_logo.webp" alt="React">
+                        </div>
+                        <div class="tech-card" data-category="pending" title="TypeScript">
+                            <img src="img/stack/lang-logos/Typescript_logo.webp" alt="TypeScript">
+                        </div>
+                        <div class="tech-card" data-category="pending" title="C#">
+                            <img src="img/stack/lang-logos/C-Sharp_Logo.webp" alt="C#">
+                        </div>
+                        <div class="tech-card" data-category="pending" title="C++">
+                            <img src="img/stack/lang-logos/C++_logo.png" alt="C++">
+                        </div>
+                        <div class="tech-card" data-category="pending" title="WordPress">
+                            <img src="img/stack/lang-logos/WordPress_blue_logo.webp" alt="WordPress">
+                        </div>
+                        <div class="tech-card" data-category="pending" title="Angular">
+                            <img src="img/stack/lang-logos/angular logo.webp" alt="Angular">
+                        </div>
+                    </div>
+                    <!-- Filtro -->
+                    <div class="tech-filter">
+                        <button class="filter-btn active" data-filter="stack">Mi Stack</button>
+                        <button class="filter-btn" data-filter="learning">Aprendiendo</button>
+                        <button class="filter-btn" data-filter="pending">Me interesan</button>
+                        <button class="filter-btn" data-filter="all">Todos</button>
+                    </div>
+                </div>
+                <!-- Logos de IA -->
+                <div class="ai-container">
+                    <h3>Agentes de IA</h3>
+                    <div class="ai-img">
+                        <img src="img/stack/ai-logos/Google_Gemini_icon.webp" alt="Google Gemini" title="Google Gemini">
+                        <img src="img/stack/ai-logos/OpenAI_logo.webp" alt="OpenAI" title="OpenAI">
+                        <img src="img/stack/ai-logos/Claude_Code_logo.png" alt="Claude Code" title="Claude Code">
+                        <img src="img/stack/ai-logos/OpenCode_logo.png" alt="OpenCode" title="OpenCode">
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <section id="proyectos">
+            <div class="section-header">
+                <span class="badge-role">Portafolio de proyectos</span>
+                <h2>Proyectos</h2>
+                <p class="section-desc">Algunos de mis proyectos personales donde se puede ver como trabajo con mi stack
+                    tecnológico definido
+                    anteriormente</p>
+            </div>
+            <div class="project-container">
+                <a href="https://comiclook-tfg.infinityfreeapp.com" class="project-card" target="_blank"
+                    rel="noopener noreferrer">
+                    <div class="comiclook-project">
+                        <img src="img/projects/comiclook_icon.ico" alt="ComicLook" title="Comiclook">
+                        <div class="project-info">
+                            <span class="project-tag">TFG &middot; Proyecto Grupal</span>
+                            <div class="comic-title-wrapper">
+                                <h3 class="title-default">ComicLook</h3>
+                                <h3 class="title-comic">ComicLook</h3>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <div class="project-card is-locked">
+                    <div class="locked-content">
+                        <span class="locked-icon">🔒</span>
+                        <h3>Próximamente...</h3>
+                    </div>
+                </div>
+                <div class="project-card is-locked">
+                    <div class="locked-content">
+                        <span class="locked-icon">🔒</span>
+                        <h3>Próximamente...</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Seccion de contacto -->
+        <section id="contacto">
+            <div class="socials-container">
+                <div class="section-header">
+                    <span class="badge-role">¿Hablamos?</span>
+                    <h2>Contáctame</h2>
+                    <p class="section-desc">
+                        Actualmente estoy en búsqueda de una oportunidad laboral como Desarrollador Web Junior. Si
+                        tienes una propuesta, un proyecto o simplemente quieres conectar, ¡estaré encantado de hablar
+                        contigo!
+                    </p>
+                </div>
+                <div class="contact-container">
+                    <!-- Correo -->
+                    <a href="mailto:isralozano14@gmail.com" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-info">
+                            <h3>E-Mail</h3>
+                            <span>isralozano14@gmail.com</span>
+                        </div>
+                    </a>
+                    <!-- Linkedin -->
+                    <a href="https://www.linkedin.com/in/israel-lozano-fern%C3%A1ndez-pacheco-1201771b8/"
+                        target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon"><img src="img/contact/LinkedIn_logo_initials.png" alt="Linkedin"
+                                title="LinkedIn"></div>
+                        <div class="contact-info">
+                            <h3>Linkedin</h3>
+                            <span>Israel Lozano Fernández-Pacheco</span>
+                        </div>
+                    </a>
+                    <!-- Github -->
+                    <a href="https://github.com/isralfp14" class="contact-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="contact-icon"><img src="img/contact/Github_logo.webp" alt="Github" title="Github">
+                        </div>
+                        <div class="contact-info">
+                            <h3>GitHub</h3>
+                            <span>isralfp14</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-text">
+                <p>&copy; 2026 Israel Lozano &middot; Desarrollador Web Junior</p>
+                <small>Construido con HTML5, CSS3 y JavaScript puro</small>
+            </div>
+
+            <!-- Boton volver hacia arriba -->
+            <a href="#hero" class="back-to-top" title="Volver al inicio">↑</a>
+        </div>
+    </footer>
+</body>
+
+</html>
